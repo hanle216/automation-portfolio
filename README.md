@@ -1,6 +1,6 @@
 # Automation Portfolio
 
-Personal test-automation portfolio (Senior QC level). Focus: framework architecture, stability, CI/CD and reporting.
+Personal test-automation portfolio. Focus: framework architecture, stability, CI/CD and reporting.
 
 | Folder | System under test | Scope |
 |---|---|---|
